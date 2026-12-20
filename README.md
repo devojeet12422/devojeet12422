@@ -4,7 +4,7 @@ I'm a **3rd-year B.Tech Computer Science & Engineering (AI/ML)** student at **Ro
 
 I'm strengthening my foundations in **software engineering, full-stack development and applied AI** — and I'm open to **internships, learning opportunities and collaboration** on useful digital products.
 
-🌐 **Portfolio:** [devojeet12422.github.io](https://devojeet12422.github.io/)  
+🌐 **Portfolio:** [devojeet12422.github.io](https://devojeet12422.github.io/) · 🗂️ **All projects & live demos:** [devojeet12422.github.io/projects.html](https://devojeet12422.github.io/projects.html)  
 💼 **LinkedIn:** [linkedin.com/in/devojeet-dey-b14b16202](https://www.linkedin.com/in/devojeet-dey-b14b16202/)  
 📧 **Email:** [devojeet12422@gmail.com](mailto:devojeet12422@gmail.com)
 
@@ -17,10 +17,12 @@ A document question-answering app built with **retrieval-augmented generation (R
 
 `Python` · `Streamlit` · `RAG` · `TF-IDF + cosine similarity` · `Groq LLM API` · `pypdf` · `python-docx`
 
+▶️ **Live demo:** [devojeet12422.github.io/studybuddy.html](https://devojeet12422.github.io/studybuddy.html)
+
 ### [AI Resume & Career Analyzer](https://github.com/devojeet12422/AI-Resume-Career-Analyzer)
 A Streamlit app that analyses a PDF resume with **ATS-style checks**, scores resume quality, detects skills, matches them against **9 career profiles** (from Web Developer to AI Engineer) and generates a personalised learning roadmap for the gaps.
 
-▶️ **Live demo:** [ai-resume-career-analyzer.streamlit.app](https://ai-resume-career-analyzer-ntqusxyc44mjqcz7kmjycm.streamlit.app/)
+▶️ **Live demo:** [devojeet12422.github.io/resume-analyzer.html](https://devojeet12422.github.io/resume-analyzer.html)
 
 `Python` · `Streamlit` · `PyMuPDF` · `ATS analysis` · `Career matching`
 
@@ -28,6 +30,8 @@ A Streamlit app that analyses a PDF resume with **ATS-style checks**, scores res
 A smart **group expense splitter** for hostel trips, flats and group dinners. Add who paid for what, and it works out who owes whom — then simplifies the debts so *n* people settle in at most *n − 1* payments. Money is handled in integer paise for exact-to-the-paisa splits, with a FastAPI + SQLite backend, web UI, CSV export and tests.
 
 `Python` · `FastAPI` · `SQLite` · `REST API` · `Debt simplification` · `pytest` · `Docker`
+
+▶️ **Live demo:** [devojeet12422.github.io/splitsettle.html](https://devojeet12422.github.io/splitsettle.html)
 
 ### [Developer Portfolio](https://devojeet12422.github.io/)
 My personal portfolio site, built with HTML & CSS and hosted on GitHub Pages — projects, skills, education and certificates in one place.
