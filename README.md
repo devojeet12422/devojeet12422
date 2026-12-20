@@ -24,6 +24,11 @@ A Streamlit app that analyses a PDF resume with **ATS-style checks**, scores res
 
 `Python` · `Streamlit` · `PyMuPDF` · `ATS analysis` · `Career matching`
 
+### [SplitSettle](https://github.com/devojeet12422/SplitSettle)
+A smart **group expense splitter** for hostel trips, flats and group dinners. Add who paid for what, and it works out who owes whom — then simplifies the debts so *n* people settle in at most *n − 1* payments. Money is handled in integer paise for exact-to-the-paisa splits, with a FastAPI + SQLite backend, web UI, CSV export and tests.
+
+`Python` · `FastAPI` · `SQLite` · `REST API` · `Debt simplification` · `pytest` · `Docker`
+
 ### [Developer Portfolio](https://devojeet12422.github.io/)
 My personal portfolio site, built with HTML & CSS and hosted on GitHub Pages — projects, skills, education and certificates in one place.
 
@@ -35,7 +40,7 @@ My personal portfolio site, built with HTML & CSS and hosted on GitHub Pages —
 
 - **Languages:** Python, C, C++, Java, SQL, HTML, CSS
 - **AI / ML:** RAG systems, LLM APIs (Groq), scikit-learn, TF-IDF retrieval
-- **Tools & frameworks:** Streamlit, Git & GitHub, PostgreSQL
+- **Tools & frameworks:** FastAPI, Streamlit, SQLite, Git & GitHub, PostgreSQL, Docker
 
 ## 🎓 Education & Training
 
