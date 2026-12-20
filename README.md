@@ -1,6 +1,52 @@
-lets build something together to remember our progress
+# Hi, I'm Devojeet Dey 👋
 
-<!---
-devojeet12422/devojeet12422 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a **3rd-year B.Tech Computer Science & Engineering (AI/ML)** student at **Roorkee Institute of Technology** (expected graduation: **May 2028**), building practical software and AI-powered applications.
+
+I'm strengthening my foundations in **software engineering, full-stack development and applied AI** — and I'm open to **internships, learning opportunities and collaboration** on useful digital products.
+
+🌐 **Portfolio:** [devojeet12422.github.io](https://devojeet12422.github.io/)  
+💼 **LinkedIn:** [linkedin.com/in/devojeet-dey-b14b16202](https://www.linkedin.com/in/devojeet-dey-b14b16202/)  
+📧 **Email:** [devojeet12422@gmail.com](mailto:devojeet12422@gmail.com)
+
+---
+
+## 🚀 Featured Projects
+
+### [StudyBuddy AI](https://github.com/devojeet12422/StudyBuddy-AI)
+A document question-answering app built with **retrieval-augmented generation (RAG)**. Upload study material (PDF, DOCX or TXT) and ask questions about its content — answers are grounded in the document instead of guesswork.
+
+`Python` · `Streamlit` · `RAG` · `TF-IDF + cosine similarity` · `Groq LLM API` · `pypdf` · `python-docx`
+
+### [AI Resume & Career Analyzer](https://github.com/devojeet12422/AI-Resume-Career-Analyzer)
+A Streamlit app that analyses a PDF resume with **ATS-style checks**, scores resume quality, detects skills, matches them against **9 career profiles** (from Web Developer to AI Engineer) and generates a personalised learning roadmap for the gaps.
+
+▶️ **Live demo:** [ai-resume-career-analyzer.streamlit.app](https://ai-resume-career-analyzer-ntqusxyc44mjqcz7kmjycm.streamlit.app/)
+
+`Python` · `Streamlit` · `PyMuPDF` · `ATS analysis` · `Career matching`
+
+### [Developer Portfolio](https://devojeet12422.github.io/)
+My personal portfolio site, built with HTML & CSS and hosted on GitHub Pages — projects, skills, education and certificates in one place.
+
+`HTML` · `CSS` · `GitHub Pages`
+
+---
+
+## 🛠️ Tech Stack
+
+- **Languages:** Python, C, C++, Java, SQL, HTML, CSS
+- **AI / ML:** RAG systems, LLM APIs (Groq), scikit-learn, TF-IDF retrieval
+- **Tools & frameworks:** Streamlit, Git & GitHub, PostgreSQL
+
+## 🎓 Education & Training
+
+- **B.Tech CSE (AI/ML)** — Roorkee Institute of Technology, expected May 2028
+- **RDBMS PostgreSQL Training** — Spoken Tutorial, IIT Bombay (92.50%, completed December 2026)
+
+## 🌱 Currently
+
+- Building applied-AI projects and learning how real products are engineered, tested and shipped
+- Looking ahead to placement season and internship opportunities
+
+---
+
+*Let's build something together to remember our progress.*
