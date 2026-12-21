@@ -33,6 +33,19 @@ A smart **group expense splitter** for hostel trips, flats and group dinners. Ad
 
 ▶️ **Live demo:** [devojeet12422.github.io/splitsettle.html](https://devojeet12422.github.io/splitsettle.html)
 
+
+### More real-world projects
+
+| Project | What it solves | Demo |
+|---|---|---|
+| [ThaliTrack](https://github.com/devojeet12422/ThaliTraker) | Hostel mess food waste — meal opt-outs + headcount prediction | [▶ Live demo](https://devojeet12422.github.io/thalitrack.html) |
+| [QueueMitra](https://github.com/devojeet12422/QueueMitra) | Campus queue tokens with live wait estimates and fair priority | [▶ Live demo](https://devojeet12422.github.io/queuemitra.html) |
+| [KhojLostFound](https://github.com/devojeet12422/KhojLostFound) | Campus lost & found fuzzy matching + claim verification | [▶ Live demo](https://devojeet12422.github.io/khoj-lost-found.html) |
+| [ExamSeat](https://github.com/devojeet12422/ExamSeat) | Exam seating generator avoiding same-branch neighbours | [▶ Live demo](https://devojeet12422.github.io/examseat.html) |
+| [BusMitra](https://github.com/devojeet12422/BusMitra) | Crowdsourced college bus ETA with confidence decay | [▶ Live demo](https://devojeet12422.github.io/busmitra.html) |
+
+All five are dependency-free Python with unit tests (74 tests total) and browser demos that re-implement the core logic in JavaScript.
+
 ### [Developer Portfolio](https://devojeet12422.github.io/)
 My personal portfolio site, built with HTML & CSS and hosted on GitHub Pages — projects, skills, education and certificates in one place.
 
