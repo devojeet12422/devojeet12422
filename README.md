@@ -38,7 +38,7 @@ A smart **group expense splitter** for hostel trips, flats and group dinners. Ad
 
 | Project | What it solves | Demo |
 |---|---|---|
-| [ThaliTrack](https://github.com/devojeet12422/ThaliTraker) | Hostel mess food waste — meal opt-outs + headcount prediction | [▶ Live demo](https://devojeet12422.github.io/thalitrack.html) |
+| [ThaliTrack](https://github.com/devojeet12422/ThaliTrack) | Hostel mess food waste — meal opt-outs + headcount prediction | [▶ Live demo](https://devojeet12422.github.io/thalitrack.html) |
 | [QueueMitra](https://github.com/devojeet12422/QueueMitra) | Campus queue tokens with live wait estimates and fair priority | [▶ Live demo](https://devojeet12422.github.io/queuemitra.html) |
 | [KhojLostFound](https://github.com/devojeet12422/KhojLostFound) | Campus lost & found fuzzy matching + claim verification | [▶ Live demo](https://devojeet12422.github.io/khoj-lost-found.html) |
 | [ExamSeat](https://github.com/devojeet12422/ExamSeat) | Exam seating generator avoiding same-branch neighbours | [▶ Live demo](https://devojeet12422.github.io/examseat.html) |
